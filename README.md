@@ -1,6 +1,6 @@
 # Tu negocio merece una web que venda, no solo que exista 🚀
 
-> **Diseño en Figma + web estática en HTML/CSS para negocios locales de Valdemoro.**
+> **Diseño de tu página + web sencilla para negocios locales de Valdemoro.**
 > Rápida, bonita en el móvil y lista en 3–5 días.
 
 👉 **[Ver el portfolio en vivo](https://ivix542.github.io/portfolio-diseno-web/)**
@@ -35,7 +35,7 @@ En el portfolio tienes dos demos navegables, con vista de escritorio y móvil:
 
 | Pack | Qué incluye | Precio |
 |---|---|---:|
-| 🎨 **Diseño Figma** | Diseño de tu página o app, listo para programar | 50–100 € |
+| 🎨 **Solo el diseño** | Diseño de tu página o app, listo para programar | 50–100 € |
 | 🌐 **Web estática** | Diseño + HTML/CSS responsive + publicación | **149–299 €** |
 | 🛠️ **Arreglos** | Responsive, CSS, pequeños cambios | 20–60 € |
 
@@ -44,7 +44,7 @@ Sin cuotas mensuales de mantenimiento. Pagas una vez y la web es tuya.
 ## Así de fácil es
 
 1. **Me cuentas tu negocio** — 10 minutos, sin tecnicismos.
-2. **Te enseño el diseño en Figma** — lo ves antes de pagar el total.
+2. **Te enseño cómo quedaría** — lo ves antes de pagar el total.
 3. **Lo paso a HTML/CSS** — rápido, accesible y pensado para el móvil.
 4. **Lo publicamos** — enlace listo para compartir con tus clientes.
 
