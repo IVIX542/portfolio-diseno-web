@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ivix542.github.io/portfolio-diseno-web/sitemap.xml
