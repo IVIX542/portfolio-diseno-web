@@ -1,6 +1,6 @@
 # Tu negocio merece una web que venda, no solo que exista 🚀
 
-> **Diseño de tu página + web sencilla para negocios locales de Valdemoro.**
+> **Diseño de tu página + web sencilla para pequeños negocios de Valdemoro: peluquerías, barberías, bares, talleres y tiendas.**
 > Rápida, bonita en el móvil y lista en 3–5 días.
 
 👉 **[Ver el portfolio en vivo](https://ivix542.github.io/portfolio-diseno-web/)**
